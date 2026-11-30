@@ -1,0 +1,10 @@
+/* Dipio brand rule (DESIGN.md): pink is an accent, never a link colour.
+   Links in page copy are ink and always underlined. */
+#content-area a.link {
+  color: inherit;
+  font-weight: 500;
+  text-decoration: underline !important;
+  text-decoration-color: currentColor;
+  text-underline-offset: 3px;
+  border-bottom: 0;
+}
