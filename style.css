@@ -8,3 +8,18 @@
   text-underline-offset: 3px;
   border-bottom: 0;
 }
+
+/* Phone screenshots shown side by side: one shape per pair, cut from the
+   bottom, so the two line up. */
+#content-area img.phone-screen {
+  width: 100%;
+  aspect-ratio: 824 / 1511;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* The reward page and the options list: taller, so the transfer fee row
+   at the bottom of the list stays in view. */
+#content-area img.phone-screen.phone-screen-tall {
+  aspect-ratio: 824 / 1648;
+}
