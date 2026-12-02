@@ -5,8 +5,10 @@ description: "Promise a reward for completing an interview, then approve and pay
 
 With participant rewards, each participant picks a gift card, prepaid Visa, charity donation or cash. Dipio emails it once you approve and pay. Rewards are paid for separately from your interview credits.
 
+Dipio has partnered with [Tremendous](https://www.tremendous.com) to deliver rewards. Participants get a seamless experience, from the email to the reward they pick, and you manage everything from Dipio.
+
 <Note>
-  Participant rewards are included in the Pro and Business plans.
+  Participant rewards are included in the Pro, Business and Enterprise plans.
 </Note>
 
 ## Set a reward on a study
@@ -18,15 +20,15 @@ With participant rewards, each participant picks a gift card, prepaid Visa, char
   <Step title="Choose who sends the reward">
     Under **Reward**, pick one of three options:
 
-    - **Participants pick a reward, Dipio sends it.** Recommended. The rest of this page covers this option.
-    - **I'll send it myself.** Participants see the reward on the welcome screen, and you send it outside Dipio.
-    - **No reward.** Participants see no reward on the welcome screen.
+    - **Participants pick a reward, Dipio sends it**. Recommended. The rest of this page covers this option.
+    - **I'll send it myself**. Participants see the reward on the welcome screen, and you send it outside Dipio.
+    - **No reward**. Participants see no reward on the welcome screen.
   </Step>
   <Step title="Set the currency and amount">
     Choose a **Currency** and enter an **Amount**, for example 20. Every participant in the study is promised the same amount.
   </Step>
   <Step title="Check the estimate">
-    Dipio multiplies your target interviews by the reward, for example 40 participants x $20 = $800. This is an estimate: you only pay for the rewards you approve.
+    Dipio multiplies your target interviews by the reward, for example 40 participants x $20 = $800. This is an estimate. You only pay for the rewards you approve. The estimate does not include the Dipio service fee.
   </Step>
 </Steps>
 
@@ -43,60 +45,65 @@ You can change the amount while a study is running. Each participant gets the am
 
 An interview appears in the **Rewards** tab when all of these are true:
 
-- It ran long enough: about 12 minutes for a Discovery or Behaviour Diagnostics study, or 6 minutes for a Guided Survey.
+- It ran long enough: 12 minutes for a Discovery or Behaviour Diagnostics study, or about 6 minutes for a Guided Survey. A Discovery interview between 6 and 12 minutes also counts if you include it in analysis.
 - It scored above zero for quality and you have not marked it as not usable.
 - The participant left an email address.
 
 Interviews that do not meet these rules are not listed, and you are never asked to pay for them.
 
-If the same email completes the study more than once, only the first interview is ready to approve. Later ones show **Awaiting approval, repeat participant**. **Approve all** skips them. Tick one to pay it anyway.
+If a participant uses the same email address for more than one interview in a study, only the first shows **Awaiting approval**. Later ones show **Awaiting approval, repeat participant**. **Approve all** skips them. Tick one to pay it anyway.
 
 ## Approve and pay
 
 Nothing is sent automatically. You approve every reward.
+
+<Note>
+  Only people with the **Manage participant rewards and balance** permission can approve and pay. Everyone else can see the tab and who to ask.
+</Note>
 
 <Steps>
   <Step title="Open the Rewards tab">
     Open the study and go to **Rewards**. Each row shows the participant, date, duration, score and amount.
   </Step>
   <Step title="Approve">
-    Choose **Approve all**, or tick the rows you want and choose **Approve and pay**. To turn a reward down, decline it and give a reason. You can undo a decline.
+    Choose **Approve all**, or tick the rows you want and choose **Approve and pay**. To turn a reward down, tick one row, choose **Decline** and give a reason. You can undo a decline.
   </Step>
   <Step title="Pay">
-    Confirm the total in the dialog. How you pay depends on how your workspace is set up, as described below.
+    Confirm the total in the dialog. Pay from your rewards balance, or pay when you approve. See [Choose how to pay](#choose-how-to-pay).
   </Step>
 </Steps>
-
-Only people with the **Manage participant rewards and balance** permission can approve and pay. Everyone else can see the tab and who to ask.
 
 <Frame caption="The Rewards tab, with interviews waiting for approval.">
   <img className="block dark:hidden" src="/images/rewards/02-rewards-tab-light.png" alt="The Rewards tab listing eight participants awaiting approval, with Export CSV and Approve all buttons" />
   <img className="hidden dark:block" src="/images/rewards/02-rewards-tab-dark.png" alt="The Rewards tab listing eight participants awaiting approval, with Export CSV and Approve all buttons" />
 </Frame>
 
-### Pay when you approve
+### Choose how to pay
 
-The dialog lists your rewards, the Dipio service fee and the total. Choose how to pay:
+| How you pay | When rewards go out |
+| --- | --- |
+| From a rewards balance you funded in advance | Usually within minutes |
+| By card when you approve | Usually within minutes. After 2 business days if your workspace is in its first 30 days, or if you pay more than $1,000 by card in a day |
+| By bank transfer when you approve | Once Dipio receives your transfer, usually 1 to 3 business days |
 
-| Method | Dipio service fee | When rewards go out |
-| --- | --- | --- |
-| Card | 10% | Within minutes |
-| Bank transfer | 7% | Once Dipio receives your transfer, usually 1 to 3 business days |
-
-The fee is never less than $1.00 for a payment.
-
-With **Bank transfer**, Dipio issues an invoice with a reference that starts with `DIPIO-RW`. Pay by ACH or wire and put the reference in the memo.
-
-For a study in another currency, you pay in US dollars at the rate on the day you pay. The dialog shows the rate before you confirm.
+<Tip>
+  We strongly recommend keeping your rewards balance funded. The money is already with Dipio when you approve, so participants get their reward in minutes and do not wait for your payment.
+</Tip>
 
 ### Pay from your rewards balance
 
-Some workspaces pay from a prepaid rewards balance. The dialog shows your balance and what is left after paying.
+Add money to your rewards balance before your study starts, then pay rewards from it. Rewards paid from a funded balance usually go out within minutes. The dialog shows your balance and what is left after paying.
+
+To size the balance, use the estimate on the study form and add the Dipio service fee.
 
 <Frame caption="When the balance is short, the dialog shows how much more you need.">
   <img className="block dark:hidden" src="/images/rewards/03-pay-from-balance-light.png" alt="The pay dialog for eight rewards, showing a rewards balance of zero and the amount still needed" />
   <img className="hidden dark:block" src="/images/rewards/03-pay-from-balance-dark.png" alt="The pay dialog for eight rewards, showing a rewards balance of zero and the amount still needed" />
 </Frame>
+
+<Warning>
+  The rewards balance is prepaid and non-refundable. Unused balance stays for future rewards.
+</Warning>
 
 If the balance is short, the dialog shows how much more you need. To add to it:
 
@@ -108,7 +115,9 @@ If the balance is short, the dialog shows how much more you need. To add to it:
     The minimum is $10. The Dipio service fee is added on top: 10% by card, or 7% by bank transfer.
   </Step>
   <Step title="Pay">
-    A card payment reaches your balance right away. A bank transfer reaches it once Dipio receives it, usually 1 to 3 business days.
+    A card payment reaches your balance within minutes. A bank transfer reaches it once Dipio receives it, usually 1 to 3 business days.
+
+    In your workspace's first 30 days, or when you add more than $1,000 by card in a day, rewards paid from that money wait 2 business days. Add to your balance at least 2 business days before you plan to approve.
   </Step>
 </Steps>
 
@@ -119,22 +128,79 @@ The fee is charged when you add to the balance, so there is no fee when you pay 
   <img className="hidden dark:block" src="/images/rewards/04-add-to-balance-dark.png" alt="The Add to your rewards balance dialog with the amount, the Dipio service fee, the total, and Card or Bank transfer" />
 </Frame>
 
-<Warning>
-  The rewards balance is prepaid and non-refundable. Unused balance stays for future rewards.
-</Warning>
+### Pay when you approve
+
+You can also pay at the moment you approve. Participants may wait longer, because the reward cannot go out until your payment reaches Dipio.
+
+The dialog lists your rewards, the Dipio service fee and the total. Choose how to pay:
+
+| Method | Dipio service fee | When rewards go out |
+| --- | --- | --- |
+| Card | 10% | Usually within minutes. After 2 business days if your workspace is in its first 30 days, or if you pay more than $1,000 by card in a day |
+| Bank transfer | 7% | Once Dipio receives your transfer, usually 1 to 3 business days |
+
+The fee is never less than $1.00 for a payment.
+
+With **Bank transfer**, Dipio issues an invoice with a reference that starts with `DIPIO-RW`. Pay by ACH or wire and put the reference in the memo.
+
+For a study in another currency, you pay in US dollars at the rate on the day you pay. The dialog shows the rate before you confirm.
 
 ## What participants receive
 
-Each participant gets an email from Dipio with their reward, sent to the address they gave at the start of the interview. The email does not name your company or your study.
+Each participant gets an email from Dipio with their reward, sent to the address they gave at the start of the interview. Nothing reaches them until you approve and pay.
 
-They choose how to take it:
+<Steps>
+  <Step title="They get an email from Dipio">
+    The email comes from **Dipio via Tremendous**, with a subject like "$20 for your time". It has a **Redeem** button that opens the reward, and it does not name your company or your study.
 
-- A gift card, from more than 2,200 brands including Amazon, DoorDash, Starbucks and Walmart
-- A prepaid Visa that works in over 200 countries
-- A charity donation
-- Cash by PayPal or Venmo
+    <Columns cols={2}>
+      <Frame caption="The reward email on a phone.">
+        <img className="phone-screen" src="/images/rewards/06-reward-email.png" alt="The reward email on a phone, from Dipio via Tremendous with the subject $20 for your time, the Dipio logo, a short message and a Redeem $20.00 USD button" />
+      </Frame>
+    </Columns>
+  </Step>
+  <Step title="They open the reward page">
+    The button opens a page headed "Your reward from Dipio". The participant taps **Redeem** and chooses from the options available in their country. They do not need a Dipio account. The page shows the date the reward expires, and its footer names Tremendous.
 
-Each participant sees only what works where they live. Cash options carry a transfer fee that comes out of the reward.
+    <Columns cols={2}>
+      <Frame caption="The reward page, opened from the email.">
+        <img className="phone-screen phone-screen-tall" src="/images/rewards/07-reward-page.png" alt="The reward page on a phone, headed Your reward from Dipio, with a Redeem $20.00 USD button and the expiry date" />
+      </Frame>
+      <Frame caption="The options for a participant in the United States.">
+        <img className="phone-screen phone-screen-tall" src="/images/rewards/08-reward-options.png" alt="The Select a product list on a phone, with the country set to United States and sections for prepaid cards, gift cards, charity donations and transfer options" />
+      </Frame>
+    </Columns>
+  </Step>
+  <Step title="They redeem it">
+    The participant picks one option, for example an Amazon gift card, and confirms. The gift card appears on the same page straight away, with a button to view its code.
+
+    <Columns cols={2}>
+      <Frame caption="Confirming an Amazon gift card.">
+        <img className="phone-screen" src="/images/rewards/09-reward-confirm.png" alt="The Amazon.com gift card screen on a phone, showing $20.00 USD and a Redeem $20.00 USD card button" />
+      </Frame>
+      <Frame caption="The redeemed gift card.">
+        <img className="phone-screen" src="/images/rewards/10-reward-redeemed.png" alt="The redeemed Amazon.com gift card on a phone, with a View code button and instructions for using it" />
+      </Frame>
+    </Columns>
+  </Step>
+</Steps>
+
+Each reward is worth the amount you promised, in the currency of the study. The participant chooses one of these:
+
+| Option | What the participant gets |
+| --- | --- |
+| Gift card | One of more than 2,200 gift cards, from brands including Amazon, DoorDash, Starbucks and Walmart |
+| Prepaid Visa | A virtual Visa card that works in over 200 countries |
+| Charity donation | A donation in place of a reward for themselves |
+| Cash | A transfer, for example by PayPal, by Venmo or to a bank account |
+
+Each participant sees only what works where they live, so the list is shorter than the full range.
+
+<Note>
+  Gift cards, prepaid cards and donations keep the full amount. Cash options carry a transfer fee that comes out of the reward. The reward page shows the fee next to each option.
+</Note>
+
+Dipio does not email participants when a reward is awaiting approval or declined, or when their interview does not qualify. If a participant asks, check their row in the **Rewards** tab.
 
 ## Track rewards
 
@@ -143,14 +209,15 @@ The **Rewards** tab shows where every reward stands:
 | Status | What it means |
 | --- | --- |
 | Awaiting approval | The interview qualifies. It is waiting for you. |
+| Awaiting approval, repeat participant | The same email already has an interview in this study. Tick the row to pay it. |
 | Declined | You turned it down. You can undo this. |
 | Awaiting payment | Approved, and your payment has not finished. |
 | Awaiting transfer | Approved, and Dipio is waiting for your bank transfer. |
-| Scheduled | Paid by card, and held until the date shown. |
-| Sending | Paid. The reward is on its way to the participant. |
-| Delivered | The reward email reached the participant. |
+| Scheduled | Paid, and held until the date shown. This applies to card payments, and to balance payments after a recent card top-up. |
+| Sending | Paid. The reward is on its way to the participant. This can take up to 3 business days. |
+| Delivered | The reward email was delivered to the participant's address. |
 | Failed | The email could not be delivered. |
-| Canceled | The reward was stopped and the payment returned. |
+| Canceled | The reward was stopped, and Dipio returned your payment. |
 
 Choose **Export CSV** to download the list with participant, amount, currency, status, delivery date and reference.
 
@@ -165,15 +232,32 @@ Your receipts and invoices are in **Settings**, then **Billing**, under **Partic
 
 <AccordionGroup>
   <Accordion title="How fast do participants get their reward?">
-    Usually within minutes of a card payment or a payment from your balance. With a bank transfer, rewards go out once Dipio receives the money.
+    Usually within minutes when you pay from a rewards balance you funded in advance. That is the fastest way, and the one we recommend. A card payment when you approve is usually as fast. With a bank transfer, rewards go out once Dipio receives the money.
 
-    Card payments wait 2 business days while a workspace is in its first 30 days, or when you pay more than $1,000 by card in a day. The row shows **Scheduled** with the date.
+    Card payments wait 2 business days while a workspace is in its first 30 days, or when you pay more than $1,000 by card in a day. The same wait applies to rewards paid from a balance you topped up by card under those conditions. The row shows **Scheduled** with the date.
+  </Accordion>
+  <Accordion title="A participant says the email never came. What do I check?">
+    Find their row in the **Rewards** tab.
+
+    - **Delivered** means the email was delivered to their address. Ask them to search for a message from **Dipio via Tremendous** and to check spam.
+    - **Failed** means the email could not be delivered. Choose **Resend** and correct the address.
+    - **Awaiting payment**, **Awaiting transfer**, **Scheduled** or **Sending** means the reward has not gone out yet.
+  </Accordion>
+  <Accordion title="Can I tell whether a participant has used their reward?">
+    No. **Delivered** means the reward email was delivered. Dipio does not show whether the participant has picked a reward.
+  </Accordion>
+  <Accordion title="Does the participant learn who ran the study?">
+    Not from the reward. The email comes from **Dipio via Tremendous**. The email and the reward page show the Dipio logo, and do not name your company or your study. Your company name appears on the welcome screen of the interview.
   </Accordion>
   <Accordion title="A participant gave the wrong email. What now?">
     If delivery fails, open the row menu and choose **Resend**. You can correct the email address, and there is no new payment.
   </Accordion>
   <Accordion title="What if a reward fails or is canceled?">
-    For a failed reward, choose **Resend** or **Cancel and refund**. A canceled reward is returned the way you paid: to your card with its share of the service fee, to your rewards balance, or by bank transfer from Dipio.
+    For a failed reward, choose **Resend** or **Cancel and refund**. Dipio returns a canceled reward the way you paid:
+
+    - **Card**: to your card, with the reward's share of the service fee.
+    - **Bank transfer**: by bank transfer from Dipio, with the reward's share of the service fee.
+    - **Rewards balance**: to your balance.
 
     A delivered reward is final and cannot be taken back.
   </Accordion>
@@ -187,12 +271,12 @@ Your receipts and invoices are in **Settings**, then **Billing**, under **Partic
     No. Your target interviews drive the estimate on the study form, but you decide which rewards to approve.
   </Accordion>
   <Accordion title="Which currencies can I use?">
-    Most. The **Currency** list on the study form shows what Dipio can pay. Russian roubles and Belarusian roubles are not supported.
+    Most. Pick one from the **Currency** list on the study form. If Dipio has no exchange rate for a currency, the form says so. Russian roubles and Belarusian roubles are not supported.
   </Accordion>
   <Accordion title="Can I send rewards myself instead?">
     Yes. Choose **I'll send it myself** on the study form. Dipio shows the promise on the welcome screen and you handle the rest.
   </Accordion>
-  <Accordion title="Why are payouts paused?">
-    If a card payment is disputed, Dipio pauses approvals for the workspace until it is resolved. Write to [hello@dipio.ai](mailto:hello@dipio.ai).
+  <Accordion title="Why are rewards paused?">
+    If a card payment is disputed, Dipio pauses approvals for the workspace until it is resolved. Rewards you already paid for wait too. Write to [hello@dipio.ai](mailto:hello@dipio.ai).
   </Accordion>
 </AccordionGroup>
