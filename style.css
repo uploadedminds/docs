@@ -12,7 +12,9 @@
 /* Phone screenshots shown side by side: one shape per pair, cut from the
    bottom, so the two line up. */
 #content-area img.phone-screen {
-  width: 100%;
+  width: 240px;
+  max-width: 100%;
+  margin-inline: auto;
   aspect-ratio: 824 / 1511;
   object-fit: cover;
   object-position: top;
