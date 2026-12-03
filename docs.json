@@ -43,11 +43,27 @@
     "groups": [
       {
         "group": "Get started",
-        "pages": ["index", "quickstart"]
+        "pages": [
+          "index",
+          "quickstart"
+        ]
       },
       {
         "group": "Recruiting and rewards",
-        "pages": ["rewards/participant-rewards"]
+        "pages": [
+          "rewards/participant-rewards"
+        ]
+      },
+      {
+        "group": "Shared credits",
+        "pages": [
+          "shared-credits/overview",
+          "shared-credits/send-and-take-back",
+          "shared-credits/request-credits",
+          "shared-credits/automatic-credits",
+          "shared-credits/managed-workspaces",
+          "shared-credits/without-business"
+        ]
       }
     ]
   }

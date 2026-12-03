@@ -1,0 +1,79 @@
+---
+title: "Managed workspaces"
+description: "A workspace your organization manages has Business features, no plan of its own and nothing to buy."
+---
+
+A managed workspace is one your organization looks after. It suits a team that should run interviews without handling a plan or a card.
+
+A managed workspace:
+
+- Has every Business feature, for as long as a workspace in the organization is on Business.
+- Has no plan of its own. It cannot choose a plan, buy credits or set automatic top-up.
+- Gets its credits from shared credits only: a request, a send, or automatic credits.
+- Starts with no credits and does not get the Free plan's monthly credits.
+
+A workspace that is not managed is **Independent**: it starts on Free and chooses its own plan.
+
+## Create a managed workspace
+
+When you create a workspace and you can send shared credits, the form has a **Plan and credits** choice:
+
+- **Managed by the organization.** Chosen for you.
+- **Independent.**
+
+With **Keep it topped up** switched on, the new workspace gets a refill rule: when it drops below 50 credits, it is sent 100, at most 300 a month. The first refill is sent as soon as the workspace is created. You can change the rule later under [Automatic credits](/shared-credits/automatic-credits).
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "305px", maxWidth: "100%" }} src="/images/shared-credits/20-create-managed-workspace-light.png" alt="The create workspace form with Managed by the organization chosen and Keep it topped up switched on" />
+  <img className="hidden dark:block mx-auto" style={{ width: "305px", maxWidth: "100%" }} src="/images/shared-credits/20-create-managed-workspace-dark.png" alt="The create workspace form with Managed by the organization chosen and Keep it topped up switched on" />
+</Frame>
+
+People who cannot send shared credits do not see the choice. Their new workspaces are independent.
+
+## What people in a managed workspace see
+
+**Billing** and **Usage** show the balance and **Request credits**. There is no plan to choose and nothing to buy.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/21-managed-billing-light.png" alt="Plan and credits in a managed workspace, with the balance and Request credits" />
+  <img className="hidden dark:block mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/21-managed-billing-dark.png" alt="Plan and credits in a managed workspace, with the balance and Request credits" />
+</Frame>
+
+See [Request credits](/shared-credits/request-credits).
+
+## Change a workspace later
+
+An organization admin can change a workspace either way. On the **Shared credits** tab, managed workspaces are marked **Managed**. Open the workspace's menu and choose **Make independent** or **Make managed**. The same choice is in the workspace's own **Settings**, **Workspace**, under its plan.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "179px", maxWidth: "100%" }} src="/images/shared-credits/06-managed-row-menu-light.png" alt="A managed workspace's menu on the Shared credits tab, with Make independent" />
+  <img className="hidden dark:block mx-auto" style={{ width: "179px", maxWidth: "100%" }} src="/images/shared-credits/06-managed-row-menu-dark.png" alt="A managed workspace's menu on the Shared credits tab, with Make independent" />
+</Frame>
+
+**Make independent**
+
+- The workspace moves to Free and chooses its own plan in Billing.
+- It keeps the credits it holds, with their expiry.
+- Features that come with Business are off until it has a plan that includes them.
+- It can still receive shared credits.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "358px", maxWidth: "100%" }} src="/images/shared-credits/09-make-independent-light.png" alt="The Make independent dialog" />
+  <img className="hidden dark:block mx-auto" style={{ width: "358px", maxWidth: "100%" }} src="/images/shared-credits/09-make-independent-dark.png" alt="The Make independent dialog" />
+</Frame>
+
+**Make managed**
+
+- The workspace gets every Business feature.
+- It has no plan of its own and buys nothing.
+- It keeps the credits it holds, with their expiry.
+- Automatic top-up is turned off, and it no longer gets Free credits.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "358px", maxWidth: "100%" }} src="/images/shared-credits/10-make-managed-light.png" alt="The Make managed dialog" />
+  <img className="hidden dark:block mx-auto" style={{ width: "358px", maxWidth: "100%" }} src="/images/shared-credits/10-make-managed-dark.png" alt="The Make managed dialog" />
+</Frame>
+
+A workspace that pays for its own plan cannot be made managed until that plan has ended.
+
+The workspace's admins are told once when it changes, with who changed it.

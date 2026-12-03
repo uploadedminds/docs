@@ -1,0 +1,57 @@
+---
+title: "Automatic credits"
+description: "Send credits to a workspace without anyone asking: a refill when it runs low, or a fixed amount every month."
+---
+
+Automatic credits send credits from the Business workspace to another workspace by a rule. Each workspace can have a refill, a monthly amount, or both.
+
+## Set a rule
+
+1. Open **Settings**, **Shared credits** in the Business workspace.
+2. In **Workspaces**, open the workspace's menu and choose **Automatic credits**.
+3. Switch on **Refill when low**, **Monthly amount**, or both, and fill in the numbers.
+4. Click **Save**.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "384px", maxWidth: "100%" }} src="/images/shared-credits/08-automatic-credits-light.png" alt="The Automatic credits dialog with a refill rule and a monthly amount" />
+  <img className="hidden dark:block mx-auto" style={{ width: "384px", maxWidth: "100%" }} src="/images/shared-credits/08-automatic-credits-dark.png" alt="The Automatic credits dialog with a refill rule and a monthly amount" />
+</Frame>
+
+## Refill when low
+
+Keeps interviews running when the balance gets low. You set three numbers:
+
+- The balance that starts a refill, for example below 100 credits.
+- How many credits each refill sends, for example 200.
+- The most to send in a month, for example 600.
+
+The dialog shows how much of the monthly limit is used.
+
+## Monthly amount
+
+Sends a fixed amount on the same day every month. You set the credits and the day.
+
+The monthly amount is sent in full or not at all. If the Business workspace cannot cover it, nothing is sent and you are told. It is sent as soon as there are enough credits.
+
+## What the Workspaces list shows
+
+The **Automatic** column shows each workspace's rule, for example **Refill below 100** or **300 every month**, or **Off**.
+
+Two labels tell you a rule needs attention:
+
+- **Limit reached.** Refills sent the month's limit and start again next month. Raise the limit or send credits by hand.
+- **Waiting for credits.** The Business workspace cannot cover the monthly amount yet.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/19-workspaces-alerts-light.png" alt="The Workspaces list with the Limit reached and Waiting for credits labels" />
+  <img className="hidden dark:block mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/19-workspaces-alerts-dark.png" alt="The Workspaces list with the Limit reached and Waiting for credits labels" />
+</Frame>
+
+A notice at the top of the tab says the same, with the workspace's name.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/17-alert-limit-light.png" alt="The notice shown when a workspace reached its monthly refill limit" />
+  <img className="hidden dark:block mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/17-alert-limit-dark.png" alt="The notice shown when a workspace reached its monthly refill limit" />
+</Frame>
+
+Automatic sends appear in **Activity** as **Refill** and **Monthly amount**, by **Automatic**.
