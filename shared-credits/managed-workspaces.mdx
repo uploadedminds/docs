@@ -14,6 +14,24 @@ A managed workspace:
 
 A workspace that is not managed is **Independent**: it starts on Free and chooses its own plan.
 
+## Managed or independent
+
+An organization on Business can have as many managed workspaces as it needs. Every workspace in the organization is one or the other:
+
+| | Managed | Independent |
+| --- | --- | --- |
+| Plan | None of its own | Its own: Free, Pro or Business |
+| Features | Every Business feature | What its own plan includes |
+| Credits | Shared credits only | Its own plan and purchases, and shared credits it is sent |
+| Billing | Nothing to pay | Its own card and invoices |
+
+Everyone who signs up with your company email address, for example `@acme.com`, joins the same organization. What happens to a workspace they create depends on who they are:
+
+- **Someone who can send shared credits** chooses on the create form: managed or independent. Managed is chosen for them.
+- **Everyone else** gets an independent workspace on Free. An organization admin can make it managed later, from the **Shared credits** tab.
+
+Example: Acme is on Business. Dana, who sends shared credits, creates **Acme Design team** as managed, and it runs on Acme's credits from the first day. Maya signs up with her `@acme.com` address and creates **Acme Research team**. It starts independent, on Free. Dana can send it credits as it is, or make it managed so it gets every Business feature.
+
 ## Create a managed workspace
 
 When you create a workspace and you can send shared credits, the form has a **Plan and credits** choice:
@@ -44,6 +62,11 @@ See [Request credits](/shared-credits/request-credits).
 ## Change a workspace later
 
 An organization admin can change a workspace either way. On the **Shared credits** tab, managed workspaces are marked **Managed**. Open the workspace's menu and choose **Make independent** or **Make managed**. The same choice is in the workspace's own **Settings**, **Workspace**, under its plan.
+
+<Frame>
+  <img className="block dark:hidden mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/04-workspaces-light.png" alt="The Workspaces list with two managed workspaces, each with its automatic rule" />
+  <img className="hidden dark:block mx-auto" style={{ width: "520px", maxWidth: "100%" }} src="/images/shared-credits/04-workspaces-dark.png" alt="The Workspaces list with two managed workspaces, each with its automatic rule" />
+</Frame>
 
 <Frame>
   <img className="block dark:hidden mx-auto" style={{ width: "179px", maxWidth: "100%" }} src="/images/shared-credits/06-managed-row-menu-light.png" alt="A managed workspace's menu on the Shared credits tab, with Make independent" />
